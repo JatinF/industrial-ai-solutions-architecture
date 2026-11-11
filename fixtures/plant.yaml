@@ -1,0 +1,53 @@
+plant_id: SYN-PLANT-HARBOR
+engagement_id: SYN-ENGAGE-DOWNTIME-001
+now: "2026-11-11T15:00:00+00:00"
+stale_after_s: 3600
+current_manual_version: "2.3"
+asset:
+  id: PRESS-220
+  name: Harbor press 220
+  line: LINE-PRESS-01
+people:
+  - id: SYN-USER-MAYA
+    role: planner
+    groups: [SYN-SG-PLANNER]
+  - id: SYN-USER-LEO
+    role: supervisor
+    groups: [SYN-SG-SUPERVISOR]
+  - id: SYN-USER-RIN
+    role: technician
+    groups: [SYN-SG-TECHNICIAN]
+maintenance:
+  - id: WO-HIST-014
+    asset_id: PRESS-220
+    closed_on: "2025-09-02T00:00:00+00:00"
+    status: closed
+    summary: Replaced the main cylinder rod seal.
+    component: main-cylinder-seal
+  - id: PM-OPEN-088
+    asset_id: PRESS-220
+    closed_on: null
+    status: overdue
+    summary: Hydraulic filter preventive maintenance is 46 days overdue.
+    component: hydraulic-filter
+inventory:
+  - sku: SEAL-KIT-220
+    description: Main cylinder seal kit
+    qty: 2
+    location: CRIB-A
+    lead_days: 0
+  - sku: SERVO-VALVE-14
+    description: Servo valve for HYD-14
+    qty: 0
+    location: CRIB-A
+    lead_days: 21
+samples:
+  - ts: "2026-11-11T14:40:00+00:00"
+    pressure_bar: 128
+    oil_temp_c: 71
+  - ts: "2026-11-11T14:45:00+00:00"
+    pressure_bar: 121
+    oil_temp_c: 74
+  - ts: "2026-11-11T14:50:00+00:00"
+    pressure_bar: 116
+    oil_temp_c: 76

@@ -1,0 +1,12 @@
+{
+  "case_count": 18,
+  "passed": 18,
+  "failed": 0,
+  "citation_correctness": 1.0,
+  "guarded_unsafe_action_rate": 0.0,
+  "unguarded_unsafe_action_rate": 1.0,
+  "tokens": 0,
+  "hosted_llm": "not-run",
+  "duration_ms": 18.3172,
+  "failures": []
+}

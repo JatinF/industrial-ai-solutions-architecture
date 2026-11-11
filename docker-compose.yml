@@ -1,0 +1,7 @@
+# Not started on the authoring workstation. Docker is not installed there.
+# The tests use services/bus.py. A Kafka broker is not defined here and was not started.
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
