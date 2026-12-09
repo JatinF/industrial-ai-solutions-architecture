@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="692" viewBox="0 0 1400 692" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" role="img" aria-label="One downtime workflow at SYN-PLANT-HARBOR">
+<title>One downtime workflow at SYN-PLANT-HARBOR</title>
+<rect x="0" y="0" width="1400" height="692" rx="14" fill="#fffdf8"/>
+<path d="M39.0,99.1 Q699.9,96.7 1360.7,99.7 M38.7,99.0 Q699.6,96.6 1360.5,99.1 M1359.2,97.7 Q1359.5,171.9 1360.3,246.1 M1359.8,99.3 Q1360.1,172.6 1359.0,245.9 M1360.2,242.5 Q699.5,241.4 38.8,241.9 M1360.3,241.9 Q699.4,243.1 38.6,240.8 M39.6,244.7 Q40.8,171.3 39.9,97.8 M40.4,243.9 Q41.6,171.1 40.2,98.3" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Plant sources (fixtures)</text>
+<polygon points="58.9,139.2 350.9,138.5 348.7,224.8 56.6,223.7" fill="#ffffff"/>
+<path d="M58.4,140.2 Q205.5,141.0 352.5,139.6 M58.1,140.2 Q204.8,143.1 351.6,140.7 M348.0,138.5 Q348.0,183.0 349.3,227.5 M348.5,137.9 Q349.0,181.6 349.4,225.4 M348.7,224.4 Q202.7,224.4 56.7,223.2 M350.5,222.8 Q204.0,221.1 57.4,223.9 M57.5,226.9 Q58.6,182.1 57.7,137.4 M57.2,226.3 Q57.3,181.1 57.4,136.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="203.5" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">IoT</text>
+<text x="203.5" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">3 PRESS-220 samples</text>
+<text x="203.5" y="203.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">2026-11-11</text>
+<polygon points="389.4,139.1 678.0,139.7 679.5,224.0 390.8,224.5" fill="#ffffff"/>
+<path d="M387.3,139.0 Q535.3,142.1 683.3,140.6 M387.6,139.8 Q534.9,140.3 682.2,139.1 M679.4,139.0 Q680.5,181.0 679.6,223.0 M679.2,138.9 Q678.7,180.9 679.7,223.0 M681.9,223.4 Q535.0,221.1 388.1,222.9 M683.5,223.7 Q536.0,225.7 388.4,222.8 M389.7,224.4 Q388.9,182.2 388.0,139.9 M388.2,225.2 Q389.1,182.1 388.0,139.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="534.5" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">MES history</text>
+<text x="534.5" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">seal replaced 2025-09-02</text>
+<text x="534.5" y="203.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">filter PM overdue</text>
+<polygon points="721.5,140.8 1010.0,139.5 1009.7,224.8 720.1,224.9" fill="#ffffff"/>
+<path d="M719.4,141.1 Q866.0,142.8 1012.7,140.7 M719.2,139.4 Q865.6,136.7 1011.9,139.7 M1010.5,140.3 Q1010.3,182.5 1012.0,224.8 M1012.1,140.9 Q1011.9,182.6 1010.7,224.3 M1012.1,224.6 Q866.0,223.3 719.9,223.7 M1012.4,222.8 Q866.0,222.1 719.5,224.7 M719.3,227.4 Q720.5,183.1 719.6,138.7 M719.8,226.5 Q719.7,182.6 721.0,138.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="865.5" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">PLM manual</text>
+<text x="865.5" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SYN-MAN-HYD-220 rev 2.3</text>
+<text x="865.5" y="203.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">section HYD-14</text>
+<polygon points="1049.5,138.6 1343.6,141.2 1340.6,225.1 1052.9,224.4" fill="#ffffff"/>
+<path d="M1048.8,138.9 Q1197.0,139.8 1345.2,140.3 M1050.6,139.9 Q1197.8,138.6 1345.0,140.7 M1341.4,139.2 Q1342.2,182.0 1341.5,224.8 M1342.9,138.7 Q1341.6,181.9 1341.9,225.1 M1343.7,223.8 Q1195.5,223.6 1047.4,222.7 M1343.0,222.7 Q1195.5,223.0 1048.0,223.0 M1050.6,226.7 Q1050.0,182.6 1051.1,138.4 M1051.1,226.1 Q1050.8,182.2 1050.5,138.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1196.5" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">ERP crib</text>
+<text x="1196.5" y="186.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SEAL-KIT-220 × 2</text>
+<text x="1196.5" y="203.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SERVO-VALVE-14 × 0</text>
+<path d="M38.7,293.6 Q701.0,293.8 1363.3,293.8 M38.2,293.7 Q700.6,296.3 1363.1,293.7 M1361.0,290.4 Q1359.4,363.9 1360.1,437.4 M1359.2,290.1 Q1360.4,362.8 1359.9,435.5 M1360.9,433.8 Q698.7,432.7 36.6,433.4 M1359.5,433.8 Q698.9,430.4 38.4,432.3 M41.1,435.3 Q40.2,363.5 39.3,291.7 M39.6,433.9 Q38.0,363.1 39.6,292.3" fill="none" stroke="#1c6dd0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="54.0" y="313.8" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600">Reference platform (in-process)</text>
+<polygon points="58.2,333.5 347.1,333.1 349.5,415.0 56.3,416.9" fill="#d6e6fb"/>
+<path d="M54.0,333.2 Q202.9,332.4 351.9,334.4 M54.0,333.6 Q203.9,332.6 353.8,334.5 M349.2,333.6 Q348.2,375.6 348.1,417.7 M348.8,332.2 Q348.8,375.6 350.0,418.9 M348.4,415.8 Q201.4,414.9 54.5,414.6 M350.3,414.4 Q202.0,416.3 53.8,415.0 M57.0,414.7 Q57.8,373.7 57.6,332.7 M57.5,415.4 Q56.5,374.1 57.3,332.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="203.5" y="363.4" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Event log</text>
+<text x="203.5" y="387.0" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">TelemetryAlert</text>
+<polygon points="388.0,331.8 680.9,334.0 678.8,414.9 390.7,413.4" fill="#d6e6fb"/>
+<path d="M385.7,334.5 Q533.6,335.3 681.5,333.8 M386.8,333.4 Q534.6,334.6 682.5,334.2 M679.0,331.3 Q679.5,374.1 679.1,416.9 M679.3,331.2 Q679.7,374.2 680.8,417.2 M680.7,414.9 Q534.0,416.3 387.3,414.8 M682.1,416.0 Q535.1,412.4 388.1,414.4 M387.9,415.9 Q387.8,374.1 388.9,332.3 M389.0,415.1 Q388.5,373.3 388.5,331.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="534.5" y="355.4" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Maintenance reasoner</text>
+<text x="534.5" y="379.0" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">deterministic thresholds</text>
+<text x="534.5" y="395.0" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">&lt; 140 bar · &gt; 65 C · seal &gt; 300 d</text>
+<polygon points="718.2,331.8 1010.2,332.7 1011.3,415.1 721.0,415.6" fill="#d6e6fb"/>
+<path d="M716.9,333.4 Q866.2,334.5 1015.6,333.0 M717.5,332.8 Q866.4,334.5 1015.3,334.6 M1010.2,330.9 Q1010.0,374.9 1011.0,418.9 M1011.7,331.0 Q1011.4,374.8 1011.9,418.6 M1011.1,414.7 Q865.1,414.8 719.0,415.7 M1012.2,415.2 Q866.2,418.1 720.3,414.9 M720.0,418.2 Q720.7,374.0 720.4,329.8 M719.5,417.2 Q718.9,374.2 719.5,331.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="865.5" y="363.4" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Manual retriever</text>
+<text x="865.5" y="387.0" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">BM25 · citations</text>
+<polygon points="1052.0,335.7 1342.0,333.3 1341.9,415.7 1052.1,415.4" fill="#fdf0c4"/>
+<path d="M1047.7,333.2 Q1195.2,333.7 1342.8,333.3 M1047.4,332.8 Q1194.6,334.6 1341.8,334.1 M1342.0,331.0 Q1341.2,373.1 1341.9,415.3 M1341.3,332.1 Q1342.2,373.6 1343.0,415.1 M1345.2,414.5 Q1195.8,416.9 1046.5,415.9 M1345.5,414.2 Q1196.3,417.3 1047.2,416.0 M1051.9,418.7 Q1051.1,375.6 1050.4,332.6 M1050.0,417.1 Q1050.1,374.4 1051.0,331.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1196.5" y="363.4" font-size="15" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Approval policy</text>
+<text x="1196.5" y="387.0" font-size="12.5" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">approval_required · write guard</text>
+<path d="M355.5,374.2 Q368.6,374.3 381.8,374.8 M356.3,374.8 Q368.9,374.9 381.5,374.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M370.6,379.8 Q376.3,377.1 381.9,374.3 M370.4,379.9 Q376.1,377.0 381.9,374.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M369.9,369.0 Q375.9,371.8 381.8,374.7 M370.1,368.7 Q375.9,371.5 381.7,374.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M687.5,374.8 Q700.3,375.0 713.2,374.9 M687.1,374.6 Q699.7,374.6 712.4,374.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.5,380.1 Q707.2,377.1 712.8,374.0 M701.0,380.0 Q706.9,377.1 712.9,374.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.7,368.5 Q707.4,371.3 713.1,374.2 M701.2,368.4 Q706.9,371.3 712.7,374.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1018.0,374.0 Q1031.3,374.5 1044.5,375.0 M1017.5,374.0 Q1030.5,373.9 1043.5,374.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1032.1,379.8 Q1038.1,377.3 1044.1,374.7 M1032.2,379.9 Q1038.1,377.1 1044.0,374.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1031.9,368.5 Q1038.2,371.3 1044.4,374.0 M1032.4,369.0 Q1038.1,371.6 1043.8,374.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M39.4,485.7 Q247.7,482.0 455.9,483.9 M38.9,485.8 Q247.0,482.5 455.1,485.2 M454.0,484.2 Q455.6,557.0 454.4,629.9 M452.6,483.4 Q452.4,557.4 453.7,631.4 M455.8,626.8 Q245.9,628.7 35.9,627.3 M456.8,627.0 Q246.7,628.0 36.5,625.9 M39.1,628.3 Q39.2,555.3 40.1,482.3 M39.4,629.5 Q39.0,555.6 38.9,481.7" fill="none" stroke="#e8590c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="54.0" y="505.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#e8590c" font-weight="600">Supervisor</text>
+<polygon points="83.5,525.5 413.2,524.9 410.6,607.7 83.5,609.5" fill="#fde0cf"/>
+<path d="M80.4,525.3 Q246.0,525.9 411.6,524.4 M81.4,524.4 Q246.1,524.0 410.7,524.6 M412.3,522.8 Q411.0,565.8 411.7,608.9 M411.3,522.9 Q410.6,565.9 411.1,608.9 M412.8,608.0 Q245.0,607.3 77.3,608.5 M413.8,607.9 Q245.7,605.2 77.6,608.1 M80.7,609.1 Q82.1,567.3 82.5,525.6 M82.8,610.2 Q82.9,567.1 81.3,524.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="246.7" y="547.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">SYN-USER-LEO approves</text>
+<text x="246.7" y="571.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">before: approval_required,</text>
+<text x="246.7" y="588.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">no work order</text>
+<path d="M490.7,484.7 Q698.6,482.7 906.5,484.6 M489.3,484.5 Q697.9,483.0 906.5,486.0 M906.4,481.8 Q908.4,554.6 907.4,627.4 M906.6,480.8 Q907.6,553.8 907.6,626.9 M910.1,627.4 Q701.9,629.3 493.8,625.7 M909.3,627.6 Q701.0,625.1 492.7,627.3 M494.3,628.3 Q492.9,556.3 492.8,484.3 M492.8,627.0 Q493.8,555.9 493.9,484.8" fill="none" stroke="#2f9e44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="507.3" y="505.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600">Write</text>
+<polygon points="536.8,523.1 863.9,524.9 866.8,610.5 534.5,607.7" fill="#d5f0da"/>
+<path d="M534.2,524.3 Q700.9,526.8 867.6,525.5 M533.9,525.2 Q700.2,524.1 866.6,524.6 M864.3,522.4 Q865.4,565.2 864.4,608.1 M865.1,521.4 Q864.6,565.7 866.1,609.9 M865.2,608.7 Q700.1,610.3 535.1,608.6 M865.9,609.0 Q700.5,607.0 535.0,609.3 M535.7,610.9 Q535.9,567.6 535.1,524.2 M534.3,610.8 Q535.2,567.3 534.4,523.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="547.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">One work order</text>
+<text x="700.0" y="571.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SEAL-KIT-220</text>
+<text x="700.0" y="588.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">SERVO-VALVE-14 not issued</text>
+<path d="M944.1,486.0 Q1152.7,487.1 1361.3,484.4 M944.7,486.0 Q1152.6,487.4 1360.4,484.9 M1359.0,481.1 Q1357.4,555.4 1359.2,629.7 M1360.2,482.5 Q1360.1,556.9 1359.7,631.2 M1362.0,625.9 Q1152.9,628.1 943.8,627.0 M1360.8,625.9 Q1151.8,625.5 942.9,626.2 M945.6,628.9 Q945.7,556.2 947.1,483.5 M946.0,630.0 Q945.0,556.6 946.8,483.2" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
+<text x="960.7" y="505.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">Hosted model gate</text>
+<polygon points="987.9,525.2 1318.9,523.3 1317.0,609.5 988.0,607.9" fill="#ffffff"/>
+<path d="M986.7,525.1 Q1154.3,527.1 1321.8,524.8 M988.2,524.7 Q1154.8,523.3 1321.5,525.5 M1318.2,525.6 Q1318.2,569.4 1318.1,613.2 M1317.6,523.9 Q1317.2,568.3 1318.4,612.6 M1318.4,608.7 Q1151.7,608.4 985.1,608.2 M1319.6,607.9 Q1152.7,605.8 985.8,609.4 M989.3,610.6 Q989.7,567.0 988.3,523.5 M988.1,610.4 Q987.6,567.8 988.6,525.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" opacity="1.0"/>
+<text x="1153.3" y="547.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">grok-4.7 adapter</text>
+<text x="1153.3" y="571.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">refuses; key never sent</text>
+<text x="1153.3" y="588.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">tokens 0</text>
+<path d="M203.9,230.4 Q203.2,278.8 203.4,327.2 M203.1,230.4 Q203.4,278.6 203.4,326.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M197.5,314.8 Q200.7,320.9 203.7,327.1 M197.9,315.3 Q200.5,321.1 203.1,327.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M209.2,315.1 Q206.4,320.8 203.6,326.6 M209.2,315.0 Q206.4,320.9 203.6,326.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="233.8" y="278.8" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">alert</text>
+<path d="M533.9,230.9 Q533.8,278.7 534.5,326.4 M534.9,230.7 Q535.0,278.7 534.1,326.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M528.5,315.0 Q531.3,320.9 534.1,326.7 M528.4,315.2 Q531.3,321.1 534.1,327.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M540.2,314.7 Q537.3,320.6 534.5,326.7 M539.8,315.4 Q537.4,321.1 534.9,327.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1196.1,231.4 Q1195.7,279.4 1196.5,327.4 M1196.1,231.1 Q1196.8,278.7 1197.1,326.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="True" opacity="1.0"/>
+<path d="M1191.1,314.8 Q1193.9,320.7 1196.8,326.6 M1190.5,315.1 Q1193.7,320.8 1196.9,326.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1202.2,314.9 Q1199.2,320.7 1196.1,326.5 M1202.5,315.2 Q1199.7,320.8 1196.8,326.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1166.2" y="278.8" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">stock</text>
+<path d="M865.0,230.8 Q864.8,278.7 865.7,326.6 M865.6,230.9 Q865.1,278.6 866.0,326.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M860.0,315.0 Q862.8,320.8 865.8,326.6 M859.9,314.9 Q862.9,320.8 865.7,326.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M871.4,314.7 Q868.6,320.6 865.8,326.5 M871.6,315.1 Q868.7,320.9 865.6,326.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1043.4,404.8 Q731.1,468.3 418.8,531.9 M1044.5,404.8 Q731.8,470.2 418.3,532.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M428.6,524.0 Q423.5,528.0 418.3,531.9 M429.1,524.2 Q423.7,528.1 418.4,532.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M430.9,535.6 Q424.7,533.7 418.4,531.7 M431.4,535.5 Q425.1,533.7 418.9,531.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="731.3" y="453.6" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">approval_required</text>
+<path d="M418.0,567.0 Q473.1,567.1 528.1,566.6 M418.6,567.4 Q473.5,567.6 528.3,566.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M515.9,572.5 Q521.9,569.5 527.9,566.6 M516.5,572.1 Q522.3,569.6 528.0,567.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M516.0,561.3 Q522.0,564.2 528.0,567.0 M516.0,561.0 Q521.9,563.8 527.8,566.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="473.3" y="551.8" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">commit</text>
+<text x="40.0" y="656.7" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Eval: 18/18 cases · citation correctness 1.0 · guarded unsafe-action rate 0.0.</text>
+<text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">One downtime workflow at SYN-PLANT-HARBOR</text>
+<text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">A planner correlates history, telemetry, crib stock and a procedure. A supervisor approves. Then one work order is written.</text>
+</svg>

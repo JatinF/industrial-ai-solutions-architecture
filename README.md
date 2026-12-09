@@ -4,14 +4,9 @@ Self-directed reference for one simulated downtime workflow. A planner correlate
 
 This is not a customer deployment, not a record of professional manufacturing work, and not evidence that any plant used it. The plant id is SYN-PLANT-HARBOR.
 
-```mermaid
-flowchart LR
-  alertIn[TelemetryAlert] --> eventLog[EventLog]
-  eventLog --> reasoner[MaintenanceReasoner]
-  reasoner --> policyChk[PolicyCheck]
-  policyChk --> approvalDesk[SupervisorApproval]
-  approvalDesk --> orderCommit[WorkOrderCommit]
-```
+![One downtime workflow: plant sources, event log, maintenance reasoner, manual retriever and approval policy, supervisor approval, and one work order.](docs/diagrams/sketch-architecture.svg)
+
+![How the reasoner builds a part plan: four tools, a hypothesis rule, supervisor approval, then a stock-checked commit.](docs/diagrams/sketch-reasoning.svg)
 
 `industrial-ref run-scenario` runs that path on fixtures. Before approval the code is `approval_required` and no work order exists. After SYN-USER-LEO approves, one order is committed. SERVO-VALVE-14 is not issued. Tokens are 0. No price is applied. No model is called.
 
